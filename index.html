@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QFC Cyber Defense Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">defense@qfc:~$</p>
+      <h1>Cyber Defense Lab</h1>
+      <p>Ferramenta defensiva para avaliar senhas, revisar sinais de phishing e simular leitura de logs suspeitos.</p>
+    </section>
+    <section class="grid">
+      <article>
+        <h2>Senha</h2>
+        <input id="password" type="text" value="Portfolio@2026">
+        <meter id="meter" min="0" max="100"></meter>
+        <strong id="score">0/100</strong>
+        <ul id="tips"></ul>
+      </article>
+      <article>
+        <h2>Phishing checklist</h2>
+        <label><input type="checkbox" class="flag"> Domínio estranho</label>
+        <label><input type="checkbox" class="flag"> Urgência artificial</label>
+        <label><input type="checkbox" class="flag"> Anexo inesperado</label>
+        <label><input type="checkbox" class="flag"> Pedido de senha/código</label>
+        <p id="risk">Risco: baixo</p>
+      </article>
+      <article class="wide">
+        <h2>Log scanner</h2>
+        <textarea id="logs" rows="7">2026-05-05 10:12 login ok user=admin ip=192.168.0.10
+2026-05-05 10:14 failed password user=admin ip=203.0.113.44
+2026-05-05 10:15 failed password user=admin ip=203.0.113.44
+2026-05-05 10:16 failed password user=admin ip=203.0.113.44</textarea>
+        <button id="scan">Escanear</button>
+        <pre id="result"></pre>
+      </article>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
